@@ -1,8 +1,8 @@
 # Inputsystem
-## Kurzinfo
-Das Inputsystem ist eine statische Klasse und ist überall im Programm verwendbar. Wie der Name es schon erwähnt ist das Inputsystem für die Tasten und Mauseingaben zuständig, die der Nutzer im Fenster des Endprogrammes eingibt. 
+## Short-Info
+The input system is a static class and can be used anywhere in the program. It is responsible for the keys and mouse inputs that the user enters in the window of the end program.
 
-##Funktion
-Um auf das Inputsystem zugreifen zu können muss man kein neues Objekt erstellen, da in der Klasse selbst schon ein Verweis auf ein statisches Objekt in der selbigen zurück gegeben wird. 
+##Function
+To access the input system, you don't have to create a new object. The class itself already returns a reference to a static object, because of... Awesomeness!
 
-##Verwendung
+##How you use it
