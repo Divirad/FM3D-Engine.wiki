@@ -5,4 +5,4 @@ The input system is a static class and can be used anywhere in the program. It i
 ##Function
 To access the input system, you don't have to create a new object. The class itself already returns a reference to a static object, because of... Awesomeness!
 
-##How you use it
+##How do I use it?
