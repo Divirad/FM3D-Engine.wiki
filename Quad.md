@@ -9,3 +9,5 @@ The Quad is rendered in coordinates of our [coordinate-system](https://github.co
 Normally, you do not need to create a quad, because the objects that you will need are all inherited from Quad. But if you still want to create a quad, you can do it like this:
 
 `Quad(Vector3f position, Vector2f size, uint color, Texture* tex)`
+`Quad(Vector3f position, Vector2f size, uint color, Texture* tex, Vector2f uvposition, Vector2f uvsize)`
+position is handed over  position of the 
