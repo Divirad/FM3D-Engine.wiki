@@ -4,3 +4,8 @@ The Quad is THE fancy class on which the COMPLETE 2D-Engine is based on. It incl
 
 ##Function
 The Quad is rendered in coordinates of our [coordinate-system](https://github.com/FM3D/Project/wiki/2D-Engine#coordinate-system). The coordinate or the 3-dimensional [Vector](https://github.com/FM3D/Project/wiki/Vector) `m_Position0` is located left at the bottom of the Quad. The Z coordinate of this [Vector](https://github.com/FM3D/Project/wiki/Vector) is to tell the [Renderer](https://github.com/FM3D/Project/wiki/2DRenderer) which quad is to be rendered first.
+
+##How do I use it?
+Normally, you do not need to create a quad, because the objects that you will need are all inherited from Quad. But if you still want to create a quad, you can do it like this:
+
+`Quad(Vector3f position, Vector2f size, uint color, Texture* tex)`
