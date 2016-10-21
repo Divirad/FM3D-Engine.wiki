@@ -15,6 +15,10 @@ Normally, you do not need to create a quad, because the objects that you will ne
 
 `Quad(Vector3f position, Vector2f size, uint color, Texture* tex, Vector2f uvposition, Vector2f uvsize)`
 
-*Position is handed over to `m_position0`. 
-*`m_position1` is calculated by adding size to `m_position0`.
-*`color` is handed over to `m_color`
+* `position` is handed over to `m_position0`. 
+* `m_position1` is calculated by adding the size to `m_position0`.
+* `color` is handed over to `m_color`
+* The [Texture](https://github.com/FM3D/Project/wiki/Texture) is set with the pointer to the Texture.
+
+Or just create an empty Quad with the constructor `Quad()`.
+To modify your Quad use the Get and Set methods which are shown in the diagram.
