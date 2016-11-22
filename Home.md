@@ -6,11 +6,15 @@ Systemvoraussetzungen
 
 ### Mindestvorraussetzungen für den Computer, auf welchem später das Spiel gespielt wird:
 •	Windows oder Linux 32-Bit/64-Bit
+
 •	OpenGL 3.3 oder höher
 ### Mindestvorraussetzungen für den Computer, auf welchem der Designer ausgeführt wird:
 •	Windows 32-Bit/64-Bit
+
 •	.Net 4.5
+
 •	Visual Studio 14
+
 •	Zum Spieltesten müssen die Voraussetzungen des Spiels erfüllt sein
 
 # Engine DLL
