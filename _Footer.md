@@ -1,3 +1,3 @@
 
 ***
-by FM3D-x
+by Felix L. & Max S.
